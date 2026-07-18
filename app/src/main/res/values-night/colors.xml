@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Adaptable Chip colors for Night Mode (Light bubbles) -->
+    <color name="chip_bg_color">#E0E0E0</color>
+    <color name="chip_text_color">#212121</color>
+    <color name="chip_close_icon_tint">#212121</color>
+
+    <!-- Input text color for Night Mode -->
+    <color name="input_text_color">#FFFFFF</color>
+
+    <!-- Dialog colors for Night Mode -->
+    <color name="dialog_bg_color">#2C2C2C</color>
+</resources>

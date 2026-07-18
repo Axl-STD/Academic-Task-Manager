@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Aesthetic Colors -->
+    <color name="bg_gradient_start_light">#F3E5F5</color>
+    <color name="bg_gradient_end_light">#E1F5FE</color>
+    <color name="bg_gradient_start_dark">#1A237E</color>
+    <color name="bg_gradient_end_dark">#121212</color>
+
+    <!-- New Purple Theme Colors for Light Mode -->
+    <color name="bg_purple_gradient_start">#EDE7F6</color>
+    <color name="bg_purple_gradient_end">#D1C4E9</color>
+
+    <color name="card_bg_light">#FFFFFF</color>
+    <color name="card_bg_dark">#1E1E1E</color>
+
+    <!-- Adaptable Chip colors (Light theme: Dark bubbles) -->
+    <color name="chip_bg_color">#CC333333</color>
+    <color name="chip_text_color">#FFFFFF</color>
+    <color name="chip_close_icon_tint">#FFFFFF</color>
+
+    <!-- Input text color (Light theme: Dark text) -->
+    <color name="input_text_color">#212121</color>
+
+    <!-- Dialog colors -->
+    <color name="dialog_bg_color">#FFFFFF</color>
+</resources>
