@@ -72,8 +72,4 @@ If you wish to deploy, run, and modify this project locally on your machine, fol
 3. Replace the active base URL domain pointing to `localhost` with your machine’s actual local network IP address (e.g., `http://192.168.X.X/api_rest_2/`). *Note: Android emulators treat `localhost` as their own internal loopback interface, meaning you must specify your machine's local IPv4 network address.*
 4. Sync your Gradle scripts (`build.gradle.kts`) and execute the application target using a connected physical device or an Android Virtual Device (AVD).
 
----
 
-## 📈 Future Scope & Extensions
-*   Finalizing full-duplex socket layers to deploy real-time internal classroom text messaging.
-*   Consuming active CANVAS open APIs to synchronize real-time homework schedules automatically without requiring manual instructor administration.
